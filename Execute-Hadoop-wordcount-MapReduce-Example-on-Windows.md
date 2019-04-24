@@ -1,7 +1,7 @@
 <h2>Groundwork</h2>
 <ol>
-<li>Download MapReduceClient.jar (Link: <a href="https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/MapReduceClient.jar">https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/MapReduceClient.jar</a>)</li>
-<li>Download Input_file.txt (Link: <a href="https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/input_file.txt">https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/blob/master/input_file.txt</a>)</li>
+<li>Download MapReduceClient.jar (Link: <a href="https://github.com/ShahbazHaroon/Hadoop-On-Windows/blob/master/MapReduceClient.jar">https://github.com/ShahbazHaroon/Hadoop-On-Windows/blob/master/MapReduceClient.jar</a>)</li>
+<li>Download Input_file.txt (Link: <a href="https://github.com/ShahbazHaroon/Hadoop-On-Windows/blob/master/input_file.txt">https://github.com/ShahbazHaroon/Hadoop-On-Windows/blob/master/input_file.txt</a>)</li>
 </ol>
 <p>Place both files in "C:/"</p>
 <h2>Hadoop Operation</h2>
@@ -10,7 +10,7 @@
 </ol>
 <pre><code>Start-all.cmd
 </code></pre>
-<p><img src="https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/raw/master/img/MapReduce/start%20all.PNG" alt="start all"></p>
+<p><img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/blob/master/img/MapReduce/start%20all.PNG" alt="start all"></p>
 <ol start="2">
 <li>Create an input directory in HDFS.</li>
 </ol>
@@ -26,25 +26,25 @@
 </ol>
 <pre><code>hadoop fs -ls /input_dir/
 </code></pre>
-<p><img src="https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/raw/master/img/MapReduce/Capture.PNG" alt="Input_file"></p>
+<p><img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/tree/master/img/MapReduce/Capture.PNG" alt="Input_file"></p>
 <ol start="5">
 <li>Verify content of the copied file.</li>
 </ol>
 <pre><code>hadoop dfs -cat /input_dir/input_file.txt
 </code></pre>
-<p><img src="https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/raw/master/img/MapReduce/fileContent.PNG" alt="Content"></p>
+<p><img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/tree/master/img/MapReduce/fileContent.PNG" alt="Content"></p>
 <ol start="6">
 <li>Run MapReduceClient.jar and also provide input and out directories.</li>
 </ol>
 <pre><code>hadoop jar C:/MapReduceClient.jar wordcount /input_dir /output_dir
 </code></pre>
-<p><img src="https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/raw/master/img/MapReduce/Success.PNG" alt="Success"></p>
+<p><img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/tree/master/img/MapReduce/Success.PNG" alt="Success"></p>
 <ol start="7">
 <li>Verify content for generated output file.</li>
 </ol>
 <pre><code>hadoop dfs -cat /output_dir/*
 </code></pre>
-<p><img src="https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/raw/master/img/MapReduce/output.PNG" alt="out"></p>
+<p><img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/tree/master/img/MapReduce/output.PNG" alt="out"></p>
 <h3>Some Other usefull commands</h3>
 <p>To leave Safe mode</p>
 <pre><code>hadoop dfsadmin –safemode leave
@@ -55,4 +55,4 @@
 <p>To Delete directory from HDFS directory</p>
 <pre><code>hadoop fs -rm -r /iutput_dir
 </code></pre>
-<p><img src="https://github.com/MuhammadBilalYar/HADOOP-INSTALLATION-ON-WINDOW-10/raw/master/img/MapReduce/command.PNG" alt="comm"></p>
+<p><img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/tree/master/img/MapReduce/command.PNG" alt="comm"></p>
