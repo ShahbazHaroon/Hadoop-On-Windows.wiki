@@ -127,4 +127,4 @@ Hadoop 2.8.0 installation on Windows
 <img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/raw/master/img/HDFS.PNG" alt="hdfs">
 </li>
 </ol>
-<h1>Congratulations, Hadoop installed.</h1>
+<h1>DONE, Hadoop installed.</h1>
