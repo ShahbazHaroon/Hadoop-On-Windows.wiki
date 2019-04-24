@@ -1,3 +1,5 @@
+<h1>Hadoop Installation on Windows</h1>
+<p>Hadoop 2.8.0 installation on Windows</p>
 <h2>Groundwork:</h2>
 <p>These softwares should be prepared to install Hadoop 2.8.0 on windows</p>
 <ol>
