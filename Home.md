@@ -17,13 +17,13 @@ Hadoop 2.8.0 installation on Windows
 <li>Extract file Hadoop 2.8.0.tar.gz or Hadoop-2.8.0.zip and place under <strong>"C:\Hadoop-2.8.0"</strong>.
 <img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/raw/master/img/Hadoop-2.8.0.png" alt="hadoop">
 </li>
-<li>Set the path HADOOP_HOME Environment variable on windows.
+<li>Set the path <strong>HADOOP_HOME</strong> Environment variable on windows.
 <img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/raw/master/img/HadoopPath.png" alt="hadoop">
 </li>
 <li>Set the path <strong>JAVA_HOME</strong> Environment variable on windows.
 <img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/raw/master/img/JavaPath.png" alt="java">
 </li>
-<li>Next we set the Hadoop bin directory path and JAVA bin directory path.
+<li>Next we set the <strong>Hadoop bin directory path and JAVA bin directory path</strong>.
 <img src="https://github.com/ShahbazHaroon/Hadoop-On-Windows/raw/master/img/binPath.png" alt="bin">
 </li>
 </ol>
