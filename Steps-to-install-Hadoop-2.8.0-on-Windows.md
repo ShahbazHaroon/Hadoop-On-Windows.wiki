@@ -1,4 +1,4 @@
-<h2>Groundwork:</h2>
+<h2>Groundwork</h2>
 <p>These softwares should be prepared to install Hadoop 2.8.0 on windows</p>
 <ol>
 <li>Download Hadoop 2.8.0 (Link: <a href="http://www-eu.apache.org/dist/hadoop/common/hadoop-2.8.0/hadoop-2.8.0.tar.gz" rel="nofollow">http://www-eu.apache.org/dist/hadoop/common/hadoop-2.8.0/hadoop-2.8.0.tar.gz</a> OR <a href="http://archive.apache.org/dist/hadoop/core//hadoop-2.8.0/hadoop-2.8.0.tar.gz" rel="nofollow">http://archive.apache.org/dist/hadoop/core//hadoop-2.8.0/hadoop-2.8.0.tar.gz</a>)</li>
